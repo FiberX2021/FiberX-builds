@@ -1,9 +1,9 @@
 {
-  "latest": 16,
-  "latest_name": "1.4.8",
+  "latest": 17,
+  "latest_name": "1.4.9",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-16.apk",
-  "sha256": "1bfe70f29c36bcfa01e04b28f2519617792bcb9d2038a2abf65b320e5c0fddb3",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-17.apk",
+  "sha256": "baf04e333565906b3355add2becd635323441ab07f5fad67fc8eef277750d396",
   "size": 8986088,
-  "notes": "Гласово търсене (Асистент/задържане на Меню, микрофон във Филми и Сериали); по-леки програма и списък с канали."
+  "notes": "Гласово (задържане на Меню): търси в канали, филми и сериали заедно, по-точно при неясно чути думи. Телефон: върти се само при включено автоматично завъртане или с бутона."
 }
