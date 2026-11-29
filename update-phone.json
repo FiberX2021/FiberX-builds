@@ -1,9 +1,9 @@
 {
-  "latest": 14,
-  "latest_name": "1.4.6",
+  "latest": 15,
+  "latest_name": "1.4.7",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-14.apk",
-  "sha256": "c6900606c1b2c1604db68dce564683243b75cfc03093ede0987326b304070484",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-15.apk",
+  "sha256": "541f203aa1e2a2a88b201c17c420e216ed66599866b8ba7fe944bc7f91bca631",
   "size": 8969704,
-  "notes": "По-плавно движение във Филми и Сериали; без подскачане след последната категория."
+  "notes": "Програма: наляво/надясно сменя деня; по-бързо и леко отваряне. По-плавно движение във Филми и Сериали."
 }
