@@ -1,9 +1,9 @@
 {
-  "latest": 11,
-  "latest_name": "1.4.3",
+  "latest": 12,
+  "latest_name": "1.4.4",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-11.apk",
-  "sha256": "7e1ba3b305c7fb5e6c38e63a77327c61a7d000419782d84ff9b7063428e373c6",
-  "size": 8969708,
-  "notes": "Превъртане без картинки на живо и в архива (по-леко, без засичане). На телефона лентата не се изпуска при задържане и плъзгането по нея не сменя канала. Брояч на връзките в Настройки."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-12.apk",
+  "sha256": "9d6a16fd71ff470f1a0665e3fd5a8603a05750a0d759592fdfb728c5139dfb5b",
+  "size": 8969704,
+  "notes": "Поправка: на телефона плъзгането назад по лентата на живо вече връща в архива. Стрелка надолу на дистанционното минава на следващия канал."
 }
