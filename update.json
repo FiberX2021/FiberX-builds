@@ -1,9 +1,9 @@
 {
-  "latest": 13,
-  "latest_name": "1.4.5",
+  "latest": 14,
+  "latest_name": "1.4.6",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-13.apk",
-  "sha256": "805b3dbbf030b3f6f22197f40f4ab7abbf64b9196acfbb002109fd701063ead9",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-14.apk",
+  "sha256": "4b0d5e751c95d69177dcc16b201d297028f874a26efbb8d247ad43417d244980",
   "size": 8969708,
-  "notes": "„Провери сега“ е избран веднага. „Видеоклуб“ вече се казва „Филми“. Във Филми и Сериали стрелките нагоре/надолу минават ред по ред през всички категории."
+  "notes": "По-плавно движение във Филми и Сериали; без подскачане след последната категория."
 }
