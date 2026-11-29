@@ -1,9 +1,9 @@
 {
-  "latest": 17,
-  "latest_name": "1.4.9",
+  "latest": 18,
+  "latest_name": "1.5.0",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-17.apk",
-  "sha256": "baf04e333565906b3355add2becd635323441ab07f5fad67fc8eef277750d396",
-  "size": 8986088,
-  "notes": "Гласово (задържане на Меню): търси в канали, филми и сериали заедно, по-точно при неясно чути думи. Телефон: върти се само при включено автоматично завъртане или с бутона."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-18.apk",
+  "sha256": "5a965a4a0b13f9ce1233ae214f3505aaa6bf024b911a32e21f40f5276e9a402f",
+  "size": 8986084,
+  "notes": "Гласово с едно натискане на Меню; видеото не спира докато говорите; сериалите се намират и на латиница/кирилица. Назад в списъка с канали и програмата работи от първия път."
 }
