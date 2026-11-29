@@ -1,9 +1,9 @@
 {
-  "latest": 9,
-  "latest_name": "1.4.1",
+  "latest": 10,
+  "latest_name": "1.4.2",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-9.apk",
-  "sha256": "f8a6b02e1c11051b48d5b76df73eede1e6dc02d6f6f75ed236652f6ffc15f7d9",
-  "size": 8953324,
-  "notes": "Бутонът за триене на дистанционното: трие при търсене и отваря програмата в ТВ на живо. Обновленията се проверяват на 15 минути."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-10.apk",
+  "sha256": "3d00db4fe615cf4164592fb898cdd36bf8bb60f083e986cec2c615eb5cc22774",
+  "size": 8953320,
+  "notes": "По-плавно превключване на каналите (остава последната картина). Лентата с времето показва и секундите. Архивът продължава със следващото предаване. Бутонът за триене затваря и програмата."
 }
