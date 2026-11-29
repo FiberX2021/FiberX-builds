@@ -1,9 +1,9 @@
 {
-  "latest": 12,
-  "latest_name": "1.4.4",
+  "latest": 13,
+  "latest_name": "1.4.5",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-12.apk",
-  "sha256": "48f00cfb6f19a9881a718c6540824f092c16487808a6e33ccefe0df0534d5218",
-  "size": 8953316,
-  "notes": "Поправка: на телефона плъзгането назад по лентата на живо вече връща в архива. Стрелка надолу на дистанционното минава на следващия канал."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-13.apk",
+  "sha256": "8cd31cfb8980d131bd19fc3b86f26cfb535de1acfd7275a1fc778d2a056aa928",
+  "size": 8969704,
+  "notes": "„Провери сега“ е избран веднага. „Видеоклуб“ вече се казва „Филми“. Във Филми и Сериали стрелките нагоре/надолу минават ред по ред през всички категории."
 }
