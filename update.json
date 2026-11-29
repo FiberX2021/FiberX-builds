@@ -1,0 +1,9 @@
+{
+  "latest": 3,
+  "latest_name": "1.2.0",
+  "min": 0,
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-3.apk",
+  "sha256": "88677ddd4476388f4c837797c7ec5c4d564abdc22bde3d68c50b580d0cbdfe72",
+  "size": 8953324,
+  "notes": "Първа тестова версия с обновяване: MAC адресът на устройството и обновления от FiberX-builds."
+}
