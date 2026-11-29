@@ -1,6 +1,8 @@
 # FiberX test builds
 
-Test versions of the FiberX app for Android TV boxes. No MAC, password or key is inside: the MAC is entered on the box.
-Boxes with the test app read `update.json` and update themselves.
+Test versions of the FiberX app. No MAC, password or key is inside: the device shows its own MAC, which FiberX adds in Ministra.
 
-Latest: **1.2.1** (versionCode 4)
+- `FiberX-test-<n>.apk` (FiberX Test Box): for TV boxes; updates from `update.json`.
+- `FiberX-test-phone-<n>.apk` (FiberX Test): for phones and tablets; updates from `update-phone.json`.
+
+Latest: **1.3.0** (versionCode 5)
