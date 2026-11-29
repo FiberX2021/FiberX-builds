@@ -1,9 +1,9 @@
 {
-  "latest": 15,
-  "latest_name": "1.4.7",
+  "latest": 16,
+  "latest_name": "1.4.8",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-15.apk",
-  "sha256": "541f203aa1e2a2a88b201c17c420e216ed66599866b8ba7fe944bc7f91bca631",
-  "size": 8969704,
-  "notes": "Програма: наляво/надясно сменя деня; по-бързо и леко отваряне. По-плавно движение във Филми и Сериали."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-16.apk",
+  "sha256": "1bfe70f29c36bcfa01e04b28f2519617792bcb9d2038a2abf65b320e5c0fddb3",
+  "size": 8986088,
+  "notes": "Гласово търсене (Асистент/задържане на Меню, микрофон във Филми и Сериали); по-леки програма и списък с канали."
 }
