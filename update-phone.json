@@ -1,9 +1,9 @@
 {
-  "latest": 8,
-  "latest_name": "1.4.0",
+  "latest": 9,
+  "latest_name": "1.4.1",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-8.apk",
-  "sha256": "52df420cc8827db63f5d7a0a2ea9d48969aafbb0ab272dbb425a7c3ef90aac8d",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-9.apk",
+  "sha256": "efe7d04dc4f408b23fa23606dff2ac74380ce3171b24140118d3b1103672c9d7",
   "size": 8953320,
-  "notes": "По-гладки менюта при гледане и по-бързо пускане на каналите и филмите."
+  "notes": "Бутонът за триене на дистанционното: трие при търсене и отваря програмата в ТВ на живо. Обновленията се проверяват на 15 минути."
 }
