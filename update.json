@@ -1,9 +1,9 @@
 {
-  "latest": 23,
-  "latest_name": "1.5.5",
+  "latest": 24,
+  "latest_name": "1.5.6",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-23.apk",
-  "sha256": "7b6135ef984107b7daad180738b89d5b69919b33554be44348acbbb185aa102c",
-  "size": 9002472,
-  "notes": "Трейлърите: поправен черен екран; превъртане с лента като в timeshift. Банер: Продължи, Отначало, Детайли, Трейлър."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-24.apk",
+  "sha256": "02bdee2a0aba83627ff54ded6dc358c3a642879fc828a1df52f3e1630b2063ae",
+  "size": 9002544,
+  "notes": "Трейлърът в отделен екран (картина и звук); Програма продължава в следващия ден; едно Назад затваря категориите и детайлите; без Архив на началния екран."
 }
