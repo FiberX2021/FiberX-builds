@@ -1,9 +1,9 @@
 {
-  "latest": 19,
-  "latest_name": "1.5.1",
+  "latest": 20,
+  "latest_name": "1.5.2",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-19.apk",
-  "sha256": "933e3928c71f989ba455232a60c8584fa8a540e982deecaacf487d6e74e39c95",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-20.apk",
+  "sha256": "a01906aa5115741eeaf6ffb9c723b96528eef4f1b43a282fa910fa4adfc4e29f",
   "size": 8986088,
-  "notes": "Гласово: каналите се разпознават по цялото име (Disney Channel); сериалите се търсят категория по категория."
+  "notes": "Гласово: английски заглавия на сериали; плавно движение без подскачане във Филми и Сериали; по-бързо приложение."
 }
