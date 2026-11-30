@@ -1,9 +1,9 @@
 {
-  "latest": 22,
-  "latest_name": "1.5.4",
+  "latest": 23,
+  "latest_name": "1.5.5",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-22.apk",
-  "sha256": "43cd6b85ac92de33a59b9d412f54841e8eb53910cfc40810fd7b843a62a37a71",
-  "size": 9002472,
-  "notes": "Провери за обновление в Настройки; трейлър и в банерите; контактите се натискат само на телефона."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-23.apk",
+  "sha256": "bcc067c4e66dfe269ec1a6ea091c57bdf0d476ab42d83274342207b11e465842",
+  "size": 9002468,
+  "notes": "Трейлърите: поправен черен екран; превъртане с лента като в timeshift. Банер: Продължи, Отначало, Детайли, Трейлър."
 }
