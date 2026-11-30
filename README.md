@@ -5,4 +5,4 @@ Test versions of the FiberX app. No MAC, password or key is inside: the device s
 - `FiberX-test-<n>.apk` (FiberX Test Box): for TV boxes; updates from `update.json`.
 - `FiberX-test-phone-<n>.apk` (FiberX Test): for phones and tablets; updates from `update-phone.json`.
 
-Latest: **1.5.3** (versionCode 21)
+Latest: **1.5.4** (versionCode 22)
