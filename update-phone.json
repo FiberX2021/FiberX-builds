@@ -1,9 +1,9 @@
 {
-  "latest": 18,
-  "latest_name": "1.5.0",
+  "latest": 19,
+  "latest_name": "1.5.1",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-18.apk",
-  "sha256": "5a965a4a0b13f9ce1233ae214f3505aaa6bf024b911a32e21f40f5276e9a402f",
-  "size": 8986084,
-  "notes": "Гласово с едно натискане на Меню; видеото не спира докато говорите; сериалите се намират и на латиница/кирилица. Назад в списъка с канали и програмата работи от първия път."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-19.apk",
+  "sha256": "933e3928c71f989ba455232a60c8584fa8a540e982deecaacf487d6e74e39c95",
+  "size": 8986088,
+  "notes": "Гласово: каналите се разпознават по цялото име (Disney Channel); сериалите се търсят категория по категория."
 }
