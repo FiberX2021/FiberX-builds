@@ -1,9 +1,9 @@
 {
-  "latest": 24,
-  "latest_name": "1.5.6",
+  "latest": 25,
+  "latest_name": "1.5.7",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-24.apk",
-  "sha256": "e7b4f183843275438b84ef3d2d95a10497c58a42dcc49e83f22a20b3aba7ebe0",
-  "size": 9002540,
-  "notes": "Трейлърът в отделен екран (картина и звук); Програма продължава в следващия ден; едно Назад затваря категориите и детайлите; без Архив на началния екран."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-25.apk",
+  "sha256": "f357f716cb14c962f247e88398b6f6bee7b083d18c0f560aecfd9720388fe9d4",
+  "size": 9002544,
+  "notes": "Трейлърът: плейърите спират и освобождават декодера (без засичане); дните в Програма следват избрания ден; без подскачане след затваряне на категориите."
 }
