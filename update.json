@@ -1,9 +1,9 @@
 {
-  "latest": 26,
-  "latest_name": "1.5.8",
+  "latest": 27,
+  "latest_name": "1.5.9",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-26.apk",
-  "sha256": "30608c75244aae20e8654d27ea58515cac986754348d1605ce60a4f6b8782ab6",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-27.apk",
+  "sha256": "890d4fe8c7f128efa86e1d62256640b63fc20e6f02f7d5b48d62005dd8c65bcc",
   "size": 9002548,
-  "notes": "По-гладка Програма; трейлърите в 480p без засичане; бутонът Трейлър в банера се стига с дистанционното; Настройки на бокса се качват най-горе."
+  "notes": "Програмата се зарежда наново, ако порталът не отговори; трейлърите тръгват по-бързо и по-сигурно."
 }
