@@ -1,9 +1,9 @@
 {
-  "latest": 27,
-  "latest_name": "1.5.9",
+  "latest": 28,
+  "latest_name": "1.6.0",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-27.apk",
-  "sha256": "8a60d8386563c0a4adf3fe8eb5fb838d5cc798f86f83f65d7bb6cf4d30bb32c0",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-28.apk",
+  "sha256": "cfcabe6157a5cfc8d481c25ff2b4561f6f525273e5436458efe71900b63bc803",
   "size": 9002544,
-  "notes": "Програмата се зарежда наново, ако порталът не отговори; трейлърите тръгват по-бързо и по-сигурно."
+  "notes": "Програмата за Днес: празен отговор от портала се пита отново, а иначе се показват текущите и следващите предавания."
 }
