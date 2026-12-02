@@ -1,9 +1,9 @@
 {
-  "latest": 29,
-  "latest_name": "1.6.1",
+  "latest": 30,
+  "latest_name": "1.6.2",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-29.apk",
-  "sha256": "1c20527784fded004d3bcdc3e57c45202cf10aa5dced7ceeaebd045fc31a5422",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-30.apk",
+  "sha256": "5720275b3ddb7495257b6396614d4c98de5786226f966d856a6e3d7c192b6293",
   "size": 9002548,
-  "notes": "Проверка на програмата: в Настройки се вижда какво връща порталът."
+  "notes": "Програмата пак се показва (порталът дава еднакъв час за начало и край). Надолу показва какво върви и докъде е; каналите се сменят с P+/P-."
 }
