@@ -1,9 +1,9 @@
 {
-  "latest": 31,
-  "latest_name": "1.6.3",
+  "latest": 32,
+  "latest_name": "1.6.4",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-31.apk",
-  "sha256": "45509070fbdc17fef50d5f4f8a842e506d23ea7717fe22eb9da608d7167b43b5",
-  "size": 9002544,
-  "notes": "По-бърза програма (съседните дни предварително); трейлърите в пълно качество и по-бързо начало; измерване на смяната на каналите и на плавността (само в тестовите версии)."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-32.apk",
+  "sha256": "04093655640f47470f2b828a07b8aba96aafd5c5cd25e7cd39048ed532969f96",
+  "size": 9018928,
+  "notes": "По-гладки менюта и програма; P надолу = следващ канал; измерване на трейлърите (само в тестовите версии)."
 }
