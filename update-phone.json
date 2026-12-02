@@ -1,9 +1,9 @@
 {
-  "latest": 30,
-  "latest_name": "1.6.2",
+  "latest": 31,
+  "latest_name": "1.6.3",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-30.apk",
-  "sha256": "b28f5fab82b701ab99d2c8b23677f95b29721629a699b43f151de26e34d0c3e4",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-31.apk",
+  "sha256": "45509070fbdc17fef50d5f4f8a842e506d23ea7717fe22eb9da608d7167b43b5",
   "size": 9002544,
-  "notes": "Програмата пак се показва (порталът дава еднакъв час за начало и край). Надолу показва какво върви и докъде е; каналите се сменят с P+/P-."
+  "notes": "По-бърза програма (съседните дни предварително); трейлърите в пълно качество и по-бързо начало; измерване на смяната на каналите и на плавността (само в тестовите версии)."
 }
