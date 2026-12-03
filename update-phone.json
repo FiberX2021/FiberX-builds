@@ -1,9 +1,9 @@
 {
-  "latest": 32,
-  "latest_name": "1.6.4",
+  "latest": 33,
+  "latest_name": "1.6.5",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-32.apk",
-  "sha256": "04093655640f47470f2b828a07b8aba96aafd5c5cd25e7cd39048ed532969f96",
-  "size": 9018928,
-  "notes": "По-гладки менюта и програма; P надолу = следващ канал; измерване на трейлърите (само в тестовите версии)."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-33.apk",
+  "sha256": "a79d8f8269f6ac13e53d9ff8c80d7022083eae7618e2f9a71751cd4e186ec031",
+  "size": 9018924,
+  "notes": "Трейлърите се отварят по-леко (направо плейъра на YouTube); по-бърза смяна на каналите."
 }
