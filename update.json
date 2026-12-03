@@ -1,9 +1,9 @@
 {
-  "latest": 34,
-  "latest_name": "1.6.6",
+  "latest": 35,
+  "latest_name": "1.6.7",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-34.apk",
-  "sha256": "9473630c90b471dbe15fe08e58c2bb0094384931a50e2c8f9efdbcc7bc440a6b",
-  "size": 9018928,
-  "notes": "По-бърза смяна на каналите (следващият канал се подготвя при P+/P−); трейлърът не губи звука."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-35.apk",
+  "sha256": "f3de7d2e92a9e727c2712dfedda1389a0d3941482ea9b68fb6b72b306de7fe98",
+  "size": 9035589,
+  "notes": "Каналите тръгват веднага и в двете посоки и от списъка; трейлърите по-гладко; гласовото и на по-нови боксове; Програмата не се бъгва при смяна на деня."
 }
