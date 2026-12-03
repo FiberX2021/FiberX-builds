@@ -1,9 +1,9 @@
 {
-  "latest": 33,
-  "latest_name": "1.6.5",
+  "latest": 34,
+  "latest_name": "1.6.6",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-33.apk",
-  "sha256": "b5029c1e40018ac4be243590fb0dff431857cce3abb592fa95258a73bcb41924",
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-34.apk",
+  "sha256": "9473630c90b471dbe15fe08e58c2bb0094384931a50e2c8f9efdbcc7bc440a6b",
   "size": 9018928,
-  "notes": "Трейлърите се отварят по-леко (направо плейъра на YouTube); по-бърза смяна на каналите."
+  "notes": "По-бърза смяна на каналите (следващият канал се подготвя при P+/P−); трейлърът не губи звука."
 }
