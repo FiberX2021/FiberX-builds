@@ -1,9 +1,9 @@
 {
-  "latest": 35,
-  "latest_name": "1.6.7",
+  "latest": 36,
+  "latest_name": "1.6.8",
   "min": 0,
-  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-35.apk",
-  "sha256": "4573f93f59281414fbf5032039d3aa5412639651c13b1b93b5e8be920c1c52ae",
-  "size": 9035585,
-  "notes": "Каналите тръгват веднага и в двете посоки и от списъка; трейлърите по-гладко; гласовото и на по-нови боксове; Програмата не се бъгва при смяна на деня."
+  "url": "https://raw.githubusercontent.com/FiberX2021/FiberX-builds/main/FiberX-test-phone-36.apk",
+  "sha256": "a1efec6a0a1ffb8e420a1601b347eec1963440e6930d6cbf7df0149f7e42f163",
+  "size": 9035581,
+  "notes": "Бутонът надолу показва и описанието на предаването."
 }
