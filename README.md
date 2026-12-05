@@ -1,8 +1,9 @@
 # FiberX test builds
 
-Test versions of the FiberX app. No MAC, password or key is inside: the device shows its own MAC, which FiberX adds in Ministra.
+**FiberX Тест** (`FiberX-test-<n>.apk`, package `bg.fiberx.tv.test`): the test version of the FiberX app, for boxes
+and phones. It works through the FiberX test server (activation with a code from its admin panel) and shows the test
+read-outs. It sits next to the real FiberX app and updates from `update-test.json`. No MAC, password or key is inside.
 
-- `FiberX-test-<n>.apk` (FiberX Test Box): for TV boxes; updates from `update.json`.
-- `FiberX-test-phone-<n>.apk` (FiberX Test): for phones and tablets; updates from `update-phone.json`.
+Latest: **1.1.43** (versionCode 43)
 
-Latest: **1.6.8** (versionCode 36)
+The older test apps that watched straight from the portal (`update.json`, `update-phone.json`) get no new versions.
